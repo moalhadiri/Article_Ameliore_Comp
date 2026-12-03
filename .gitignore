@@ -1,0 +1,17 @@
+# Generated simulation output
+**/results/
+*.mat
+*.asv
+slurm-*.out
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

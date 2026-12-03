@@ -1,0 +1,3 @@
+matlab/results/
+*.asv
+slurm-*.out
